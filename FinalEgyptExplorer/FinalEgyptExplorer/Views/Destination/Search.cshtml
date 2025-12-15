@@ -1,0 +1,21 @@
+﻿@model List<Destination>
+
+<h1>Search Results</h1>
+
+@if (Model != null && Model.Any())
+{
+    <ul class="search-results">
+        @foreach (var dest in Model)
+        {
+            <li>
+                <a asp-action="DestinationDetails" asp-controller="Destination" asp-route-id="@dest.Id">
+                    @dest.Name
+                </a>
+            </li>
+        }
+    </ul>
+}
+else
+{
+    <p>No destinations found.</p>
+}

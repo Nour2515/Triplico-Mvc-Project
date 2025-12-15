@@ -1,0 +1,71 @@
+﻿.trip-details-container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.trip-title {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.trip-description {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    color: #444;
+}
+
+.trip-info-box {
+    background: #f8f8f8;
+    padding: 15px;
+    border-left: 4px solid #3498db;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+    .trip-info-box p {
+        margin: 5px 0;
+        font-size: 17px;
+    }
+
+.trip-actions {
+    margin-top: 20px;
+}
+
+/* Primary Button */
+.btn-primary-custom {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 18px;
+    transition: 0.2s ease-in-out;
+}
+
+    .btn-primary-custom:hover {
+        background: #217dbb;
+    }
+
+/* Admin Button */
+.btn-secondary-custom {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #555;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 18px;
+    transition: 0.2s;
+}
+
+    .btn-secondary-custom:hover {
+        background: #333;
+    }

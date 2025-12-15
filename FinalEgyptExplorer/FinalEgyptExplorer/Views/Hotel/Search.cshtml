@@ -1,0 +1,74 @@
+﻿@model SearchHotelVM
+@{
+    Layout = "_Layout";
+}
+<div class="search-container">
+    <div class="search-card">
+        <h2>Search Hotels by City</h2>
+
+        <form asp-action="Search" method="post">
+            <label>Select City</label>
+            <select asp-for="SelectedDestinationId"
+                    asp-items="Model.Destinations">
+                <option value="">-- Choose City --</option>
+            </select>
+
+            <button type="submit">Search</button>
+        </form>
+    </div>
+</div>
+
+<style>
+    .search-container {
+        display: flex;
+        justify-content: center;
+        margin-top: 40px;
+    }
+
+    .search-card {
+        width: 420px;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 0 12px rgba(0,0,0,0.15);
+        background: #fff;
+        text-align: center;
+    }
+
+        .search-card h2 {
+            color: #0d6efd;
+            margin-bottom: 20px;
+        }
+
+        .search-card form {
+            text-align: left;
+        }
+
+        .search-card label {
+            font-weight: bold;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .search-card select {
+            width: 100%;
+            padding: 10px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            border: 1px solid #aaa;
+        }
+
+        .search-card button {
+            width: 100%;
+            padding: 10px;
+            background: #0d6efd;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+            .search-card button:hover {
+                background: #0b5ed7;
+            }
+</style>

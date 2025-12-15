@@ -1,0 +1,78 @@
+﻿@model HotelVM
+
+<h2>Add Hotel</h2>
+
+<form asp-action="AddHotel" method="post">
+    <div>
+        <label>Name</label>
+        <input asp-for="Name" />
+    </div>
+
+    <div>
+        <label>Description</label>
+        <textarea asp-for="Description"></textarea>
+    </div>
+
+    <div>
+        <label>Rating</label>
+        <input asp-for="Rating" type="number" min="1" max="5" />
+    </div>
+
+    <label>Select City</label>
+    <select asp-for="SelectedDestinationId"
+            asp-items="Model.Destinations">
+        <option value="">-- Choose City --</option>
+    </select>
+    <div class="form-group">
+
+    <hr />
+
+    <h3>Rooms</h3>
+    <div id="roomsContainer">
+        <div class="room-item">
+            <label>Number of Rooms</label>
+            <input name="rooms[0].Number" type="number" min="1" />
+
+            <label>Type</label>
+            <input name="rooms[0].Type" type="text" />
+
+            <label>Price Per Night</label>
+            <input name="rooms[0].PricePerNight" type="number" min="0" step="0.01" />
+
+            <label>Capacity</label>
+            <input name="rooms[0].Capacity" type="number" min="1" />
+        </div>
+    </div>
+
+    <button type="button" id="addRoomBtn">Add Another Room</button>
+
+    <hr />
+    <button type="submit">Save Hotel</button>
+</form>
+
+@section Scripts {
+    <script>
+        let roomIndex = 1;
+        document.getElementById("addRoomBtn").addEventListener("click", function() {
+            const container = document.getElementById("roomsContainer");
+
+            const div = document.createElement("div");
+            div.className = "room-item";
+            div.innerHTML = `
+                <label>Number of Rooms</label>
+                <input name="rooms[${roomIndex}].Number" type="number" min="1" />
+
+                <label>Type</label>
+                <input name="rooms[${roomIndex}].Type" type="text" />
+
+                <label>Price Per Night</label>
+                <input name="rooms[${roomIndex}].PricePerNight" type="number" min="0" step="0.01" />
+
+                <label>Capacity</label>
+                <input name="rooms[${roomIndex}].Capacity" type="number" min="1" />
+            `;
+            container.appendChild(div);
+            roomIndex++;
+        });
+    </script>
+}

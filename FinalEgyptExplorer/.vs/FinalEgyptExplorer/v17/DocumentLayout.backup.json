@@ -1,0 +1,663 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\wwwroot\\css\\multiroombooking.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\wwwroot\\css\\multiroombooking.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\wwwroot\\css\\hoteldetails.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\wwwroot\\css\\hoteldetails.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\controllers\\destinationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\controllers\\destinationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\views\\destination\\destinationdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\views\\destination\\destinationdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\views\\destination\\landmarkdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\views\\destination\\landmarkdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\wwwroot\\css\\navbar.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\wwwroot\\css\\navbar.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\views\\hotel\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\views\\hotel\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\views\\admin\\addhotel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\views\\admin\\addhotel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\views\\hotel\\hoteldetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\views\\hotel\\hoteldetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\viewmodels\\trippackagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\viewmodels\\trippackagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\views\\hotel\\getallhotels.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\views\\hotel\\getallhotels.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\wwwroot\\css\\admin-users.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\wwwroot\\css\\admin-users.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\views\\admin\\getallusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\views\\admin\\getallusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\repo\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\repo\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\irepo\\iuserrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\irepo\\iuserrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\repo\\hotelrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\repo\\hotelrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\irepo\\ihotelrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\irepo\\ihotelrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\views\\admin\\edithotel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\views\\admin\\edithotel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\controllers\\hotelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\controllers\\hotelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\viewmodels\\hotelvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\viewmodels\\hotelvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\models\\entities\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\models\\entities\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\viewmodels\\roomvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\viewmodels\\roomvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\models\\entities\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\models\\entities\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\views\\admin\\addtrip.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\views\\admin\\addtrip.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\views\\booking\\getallbooking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\views\\booking\\getallbooking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\views\\trippackages\\getalltrips.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\views\\trippackages\\getalltrips.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\wwwroot\\css\\destinations.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\wwwroot\\css\\destinations.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\wwwroot\\css\\mybookings.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\wwwroot\\css\\mybookings.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\views\\trippackages\\tripdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\views\\trippackages\\tripdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\controllers\\trippackagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\controllers\\trippackagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\wwwroot\\js\\trips-user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\wwwroot\\js\\trips-user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|c:\\users\\nourp\\onedrive\\desktop\\depi\\the final project\\final\\finalegyptexplorer\\finalegyptexplorer\\wwwroot\\css\\trip-details.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{488B3924-3B11-4B99-AF7F-DD1D0E6F3137}|FinalEgyptExplorer\\FinalEgyptExplorer.csproj|solutionrelative:finalegyptexplorer\\wwwroot\\css\\trip-details.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 272,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 14,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MultiRoomBooking.css",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\MultiRoomBooking.css",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\wwwroot\\css\\MultiRoomBooking.css",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\MultiRoomBooking.css*",
+              "RelativeToolTip": "FinalEgyptExplorer\\wwwroot\\css\\MultiRoomBooking.css*",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-12T21:20:54.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HotelDetails.css",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\HotelDetails.css",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\wwwroot\\css\\HotelDetails.css",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\HotelDetails.css",
+              "RelativeToolTip": "FinalEgyptExplorer\\wwwroot\\css\\HotelDetails.css",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-12T21:20:44.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DestinationController.cs",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Controllers\\DestinationController.cs",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Controllers\\DestinationController.cs",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Controllers\\DestinationController.cs",
+              "RelativeToolTip": "FinalEgyptExplorer\\Controllers\\DestinationController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA+wBkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T21:00:38.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LandMarkDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Destination\\LandMarkDetails.cshtml",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Views\\Destination\\LandMarkDetails.cshtml",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Destination\\LandMarkDetails.cshtml",
+              "RelativeToolTip": "FinalEgyptExplorer\\Views\\Destination\\LandMarkDetails.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAB4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T20:57:45.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HotelDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Hotel\\HotelDetails.cshtml",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Views\\Hotel\\HotelDetails.cshtml",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Hotel\\HotelDetails.cshtml",
+              "RelativeToolTip": "FinalEgyptExplorer\\Views\\Hotel\\HotelDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T12:00:31.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "admin-users.css",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\admin-users.css",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\wwwroot\\css\\admin-users.css",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\admin-users.css",
+              "RelativeToolTip": "FinalEgyptExplorer\\wwwroot\\css\\admin-users.css",
+              "ViewState": "AgIAADsAAAAAAAAAAAAswF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-27T23:23:02.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "admin.css",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\admin.css",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\wwwroot\\css\\admin.css",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\admin.css",
+              "RelativeToolTip": "FinalEgyptExplorer\\wwwroot\\css\\admin.css",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAswNAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-27T23:22:40.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Repo\\UserRepo.cs",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Repo\\UserRepo.cs",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Repo\\UserRepo.cs",
+              "RelativeToolTip": "FinalEgyptExplorer\\Repo\\UserRepo.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA0wC0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T23:11:53.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IUserRepo.cs",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\IRepo\\IUserRepo.cs",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\IRepo\\IUserRepo.cs",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\IRepo\\IUserRepo.cs",
+              "RelativeToolTip": "FinalEgyptExplorer\\IRepo\\IUserRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T23:10:39.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "navbar.css",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\navbar.css",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\wwwroot\\css\\navbar.css",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\navbar.css",
+              "RelativeToolTip": "FinalEgyptExplorer\\wwwroot\\css\\navbar.css",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-27T23:07:31.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\wwwroot\\css\\style.css",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "FinalEgyptExplorer\\wwwroot\\css\\style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-27T23:07:30.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "FinalEgyptExplorer\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswDUAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T23:05:15.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FinalEgyptExplorer\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T22:52:27.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GetAllUsers.cshtml",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Admin\\GetAllUsers.cshtml",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Views\\Admin\\GetAllUsers.cshtml",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Admin\\GetAllUsers.cshtml",
+              "RelativeToolTip": "FinalEgyptExplorer\\Views\\Admin\\GetAllUsers.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwCIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T22:31:18.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetAllHotels.cshtml",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Hotel\\GetAllHotels.cshtml",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Views\\Hotel\\GetAllHotels.cshtml",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Hotel\\GetAllHotels.cshtml",
+              "RelativeToolTip": "FinalEgyptExplorer\\Views\\Hotel\\GetAllHotels.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T21:09:39.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HotelRepo.cs",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Repo\\HotelRepo.cs",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Repo\\HotelRepo.cs",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Repo\\HotelRepo.cs",
+              "RelativeToolTip": "FinalEgyptExplorer\\Repo\\HotelRepo.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAQwBIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T19:29:07.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IHotelRepo.cs",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\IRepo\\IHotelRepo.cs",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\IRepo\\IHotelRepo.cs",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\IRepo\\IHotelRepo.cs",
+              "RelativeToolTip": "FinalEgyptExplorer\\IRepo\\IHotelRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T19:26:18.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EditHotel.cshtml",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Admin\\EditHotel.cshtml",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Views\\Admin\\EditHotel.cshtml",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Admin\\EditHotel.cshtml",
+              "RelativeToolTip": "FinalEgyptExplorer\\Views\\Admin\\EditHotel.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T18:29:43.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RoomVM.cs",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\ViewModels\\RoomVM.cs",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\ViewModels\\RoomVM.cs",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\ViewModels\\RoomVM.cs",
+              "RelativeToolTip": "FinalEgyptExplorer\\ViewModels\\RoomVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T15:18:26.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TripPackageVm.cs",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\ViewModels\\TripPackageVm.cs",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\ViewModels\\TripPackageVm.cs",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\ViewModels\\TripPackageVm.cs",
+              "RelativeToolTip": "FinalEgyptExplorer\\ViewModels\\TripPackageVm.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T14:17:00.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Hotel\\Search.cshtml",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Views\\Hotel\\Search.cshtml",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Hotel\\Search.cshtml",
+              "RelativeToolTip": "FinalEgyptExplorer\\Views\\Hotel\\Search.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T14:15:41.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AddTrip.cshtml",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Admin\\AddTrip.cshtml",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Views\\Admin\\AddTrip.cshtml",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Admin\\AddTrip.cshtml",
+              "RelativeToolTip": "FinalEgyptExplorer\\Views\\Admin\\AddTrip.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwCMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T13:35:46.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Hotel.cs",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Models\\Entities\\Hotel.cs",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Models\\Entities\\Hotel.cs",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Models\\Entities\\Hotel.cs",
+              "RelativeToolTip": "FinalEgyptExplorer\\Models\\Entities\\Hotel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:22:08.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Models\\Entities\\Room.cs",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Models\\Entities\\Room.cs",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Models\\Entities\\Room.cs",
+              "RelativeToolTip": "FinalEgyptExplorer\\Models\\Entities\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:00:21.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "FinalEgyptExplorer\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAswEkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T22:23:16.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddHotel.cshtml",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Admin\\AddHotel.cshtml",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Views\\Admin\\AddHotel.cshtml",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Admin\\AddHotel.cshtml",
+              "RelativeToolTip": "FinalEgyptExplorer\\Views\\Admin\\AddHotel.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T22:20:06.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "HotelVM.cs",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\ViewModels\\HotelVM.cs",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\ViewModels\\HotelVM.cs",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\ViewModels\\HotelVM.cs",
+              "RelativeToolTip": "FinalEgyptExplorer\\ViewModels\\HotelVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T22:11:42.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HotelController.cs",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Controllers\\HotelController.cs",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Controllers\\HotelController.cs",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Controllers\\HotelController.cs",
+              "RelativeToolTip": "FinalEgyptExplorer\\Controllers\\HotelController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAiwC0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T22:11:15.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Controllers\\RoleController.cs",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "FinalEgyptExplorer\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA3wBAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T21:57:32.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "FinalEgyptExplorer\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T21:53:21.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "destinations.css",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\destinations.css",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\wwwroot\\css\\destinations.css",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\destinations.css",
+              "RelativeToolTip": "FinalEgyptExplorer\\wwwroot\\css\\destinations.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-25T21:12:32.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FinalEgyptExplorer\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T20:12:43.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "MyBookings.css",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\MyBookings.css",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\wwwroot\\css\\MyBookings.css",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\MyBookings.css",
+              "RelativeToolTip": "FinalEgyptExplorer\\wwwroot\\css\\MyBookings.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-25T20:10:56.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GetAllBooking.cshtml",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Booking\\GetAllBooking.cshtml",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Views\\Booking\\GetAllBooking.cshtml",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Booking\\GetAllBooking.cshtml",
+              "RelativeToolTip": "FinalEgyptExplorer\\Views\\Booking\\GetAllBooking.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T20:10:38.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TripPackagesController.cs",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Controllers\\TripPackagesController.cs",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Controllers\\TripPackagesController.cs",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Controllers\\TripPackagesController.cs",
+              "RelativeToolTip": "FinalEgyptExplorer\\Controllers\\TripPackagesController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T20:02:37.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "trip-details.css",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\trip-details.css",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\wwwroot\\css\\trip-details.css",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\css\\trip-details.css",
+              "RelativeToolTip": "FinalEgyptExplorer\\wwwroot\\css\\trip-details.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-25T19:47:42.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TripDetail.cshtml",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\TripPackages\\TripDetail.cshtml",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Views\\TripPackages\\TripDetail.cshtml",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\TripPackages\\TripDetail.cshtml",
+              "RelativeToolTip": "FinalEgyptExplorer\\Views\\TripPackages\\TripDetail.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T19:46:13.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "trips-user.js",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\js\\trips-user.js",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\wwwroot\\js\\trips-user.js",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\wwwroot\\js\\trips-user.js",
+              "RelativeToolTip": "FinalEgyptExplorer\\wwwroot\\js\\trips-user.js",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAswG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-25T19:23:27.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GetAllTrips.cshtml",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\TripPackages\\GetAllTrips.cshtml",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Views\\TripPackages\\GetAllTrips.cshtml",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\TripPackages\\GetAllTrips.cshtml",
+              "RelativeToolTip": "FinalEgyptExplorer\\Views\\TripPackages\\GetAllTrips.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T19:20:44.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DestinationDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Destination\\DestinationDetails.cshtml",
+              "RelativeDocumentMoniker": "FinalEgyptExplorer\\Views\\Destination\\DestinationDetails.cshtml",
+              "ToolTip": "C:\\Users\\nourp\\OneDrive\\Desktop\\DEPI\\the Final Project\\Final\\FinalEgyptExplorer\\FinalEgyptExplorer\\Views\\Destination\\DestinationDetails.cshtml",
+              "RelativeToolTip": "FinalEgyptExplorer\\Views\\Destination\\DestinationDetails.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwDYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T17:34:20.522Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

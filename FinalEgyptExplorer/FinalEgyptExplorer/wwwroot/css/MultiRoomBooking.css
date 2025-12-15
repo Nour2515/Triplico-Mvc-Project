@@ -1,0 +1,48 @@
+﻿.multiroom-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.page-title {
+    text-align: center;
+    color: #0d6efd;
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    color: #0d6efd;
+    margin: 20px 0 10px 0;
+}
+
+.rooms-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.room-card {
+    background: #fff;
+    margin:10px; 
+   
+}
+.room-inputs div {
+    padding:5px;
+
+}

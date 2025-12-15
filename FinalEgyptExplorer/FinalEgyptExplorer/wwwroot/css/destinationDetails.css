@@ -1,0 +1,145 @@
+﻿/* Page Header */
+.details-header {
+    text-align: center;
+    padding: 40px 0;
+    background: #00bfff;
+    color: #fff;
+}
+
+    .details-header h1 {
+        font-size: 3rem;
+        margin: 0;
+    }
+
+/* Main Container */
+.details-container {
+    display: flex;
+    gap: 40px;
+    padding: 60px;
+}
+
+.image-section img {
+    width: 450px;
+    border-radius: 18px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.2);
+}
+
+.info-section {
+    flex: 1;
+}
+
+    .info-section h2,
+    .info-section h3 {
+        color: #00bfff;
+    }
+
+    .info-section p {
+        line-height: 1.6;
+    }
+
+/* Landmarks Grid */
+.landmark-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.landmark-card {
+    position: relative;
+    height: 180px;
+    border-radius: 15px;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+    .landmark-card:hover {
+        transform: scale(1.05);
+    }
+
+    .landmark-card .overlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(0,0,0,0.4);
+        transition: 0.3s;
+    }
+
+    .landmark-card:hover .overlay {
+        background: rgba(0,0,0,0.7);
+    }
+
+.landmark-info {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    color: #fff;
+}
+
+    .landmark-info h4 {
+        margin: 0 0 10px 0;
+        color: #00bfff;
+    }
+
+.landmark-btn {
+    background: #00bfff;
+    color: #111;
+    padding: 6px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+    .landmark-btn:hover {
+        background: #009acd;
+    }
+
+/* Buttons */
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 10px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.primary {
+    background: #00bfff;
+    color: #fff;
+}
+
+    .primary:hover {
+        background: #009acd;
+    }
+
+.secondary {
+    background: #eee;
+    color: #111;
+}
+
+    .secondary:hover {
+        background: #ddd;
+    }
+
+/* Responsive */
+@media (max-width: 900px) {
+    .details-container {
+        flex-direction: column;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .image-section img {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}

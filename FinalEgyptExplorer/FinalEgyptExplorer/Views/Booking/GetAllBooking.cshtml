@@ -1,0 +1,83 @@
+﻿@using FinalEgyptExplorer
+@model List<Booking>
+
+@{
+    ViewData["Title"] = "My Bookings";
+    Layout = "_Layout";
+}
+
+<link rel="stylesheet" href="~/css/MyBookings.css" asp-append-version="true" />
+
+<section class="mybookings-header">
+    <h1>My Bookings</h1>
+    <p>Here you can check your bookings status and details.</p>
+</section>
+
+<section class="mybookings-filters mb-4">
+    <a href="@Url.Action("GetAllBooking", "Booking", new { status = "pending" })"
+       class="btn btn-warning me-2">
+        Pending Bookings
+    </a>
+
+    <a href="@Url.Action("GetAllBooking", "Booking", new { status = "paid" })"
+       class="btn btn-success me-2">
+        Paid Bookings
+    </a>
+
+    <a href="@Url.Action("GetAllBooking", "Booking")"
+       class="btn btn-secondary">
+        Show All
+    </a>
+</section>
+
+<section class="mybookings-table-wrapper">
+    @if (Model == null || !Model.Any())
+    {
+        <p class="no-bookings">You have no bookings at the moment.</p>
+    }
+    else
+    {
+        <table class="mybookings-table table table-hover">
+            <thead>
+                <tr>
+                    <th>Trip</th>
+                    <th>Persons</th>
+                    <th>Total Price</th>
+                    <th>Status</th>
+                    <th>Check-in</th>
+                    <th>Check-out</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var booking in Model)
+                {
+                    <tr>
+                        <td>@(booking.TripPackage?.Title ?? "Room Booking")</td>
+                        <td>@booking.NumberOfPersons</td>
+                        <td>@booking.TotalPrice.ToString("0.00") EGP</td>
+                        <td>
+                            @switch (booking.Status)
+                            {
+                                case BookingStatus.Pending:
+                                    <button class="btn-status pending">Pending</button>
+                                    ;
+                                    break;
+                                case BookingStatus.Paid:
+                                    <button class="btn-status paid">Paid</button>
+                                    ;
+                                    break;
+                                default:
+                                    <button class="btn-status default">@booking.Status</button>
+                                    ;
+                                    break;
+                            }
+                        </td>
+                        <td>@booking.CheckInDate.ToShortDateString()</td>
+                        <td>@booking.CheckOutDate.ToShortDateString()</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</section>

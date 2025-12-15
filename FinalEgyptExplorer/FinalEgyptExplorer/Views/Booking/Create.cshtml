@@ -1,0 +1,35 @@
+﻿@model CreateBookingVm
+
+<h2 style="color:#2a4d69; margin-bottom:20px;">Book Trip: @Model.TripName</h2>
+
+<form asp-action="SaveCreate" method="post"
+      style="background:#f7f7f7; padding:20px; border-radius:12px; width:350px;">
+
+    <input asp-for="TripId" type="hidden" />
+
+    <div style="margin-bottom:15px;">
+        <label asp-for="TripName" style="font-weight:600;">Trip Name</label><br />
+        <input asp-for="TripName" readonly
+               style="width:100%; padding:8px; border-radius:6px; border:1px solid #ccc;" />
+    </div>
+
+    <div style="margin-bottom:15px;">
+        <label asp-for="TripPricePerPerson" style="font-weight:600;">Price per Person</label><br />
+        <input asp-for="TripPricePerPerson" readonly
+               style="width:100%; padding:8px; border-radius:6px; border:1px solid #ccc;" />
+    </div>
+
+    <div style="margin-bottom:15px;">
+        <label asp-for="NumberOfPersons" style="font-weight:600;">Number of Persons</label><br />
+        <input asp-for="NumberOfPersons" min="1" required
+               style="width:100%; padding:8px; border-radius:6px; border:1px solid #ccc;" />
+        <span asp-validation-for="NumberOfPersons" style="color:red; font-size:14px;"></span>
+    </div>
+
+    <button type="submit"
+            style="background:#2a4d69; color:white; padding:10px 15px;
+                   border: none; border-radius:6px; cursor:pointer; width:100%;">
+        Confirm Booking
+    </button>
+
+</form>

@@ -1,0 +1,85 @@
+﻿@model List<Hotel>
+
+@{
+    ViewData["Title"] = "Hotels";
+}
+<link rel="stylesheet" href="~/css/Hotel.css" asp-append-version="true" />
+
+
+<h1 class="mb-4 text-primary">All Hotels</h1>
+
+@if (User.Identity.IsAuthenticated && User.IsInRole("Admin"))
+{
+    <button style="margin-bottom:15px;">
+        <a asp-action="AddHotel" asp-controller="Admin" style="text-decoration:none;">Add</a>
+    </button>
+}
+
+<!-- Search Box -->
+<input type="text" id="hotelSearch" placeholder="Search by Hotel, Description, City"
+       class="form-control mb-3" onkeyup="filterHotels()" />
+
+<table id="hotelsTable" class="table table-hover table-bordered align-middle">
+    <thead class="table-dark text-center">
+        <tr>
+            <th>Hotel Name</th>
+            <th>Description</th>
+            <th>Destination</th>
+            <th>Rating</th>
+            <th>Rooms</th>
+
+            @if (User.Identity.IsAuthenticated && User.IsInRole("Admin"))
+            {
+                <th>Action</th>
+            }
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var hotel in Model)
+        {
+            <tr onclick="window.location='@Url.Action("HotelDetails", "Hotel", new { id = hotel.Id })'"
+                style="cursor:pointer;">
+
+                <td>@hotel.Name</td>
+                <td>@hotel.Description</td>
+                <td>@hotel.Destination?.Name</td>
+                <td>@hotel.rating ⭐</td>
+                <td>@hotel.Rooms?.Count(r => r.Availability) Available</td>
+
+                @if (User.Identity.IsAuthenticated && User.IsInRole("Admin"))
+                {
+                    <td>
+                        <a asp-action="EditHotel" asp-controller="Admin" asp-route-id="@hotel.Id">Edit</a> |
+                        <a asp-action="DeleteHotel" asp-controller="Admin" asp-route-id="@hotel.Id"
+                           class="btn btn-danger btn-sm"
+                           onclick="return confirm('Are you sure you want to delete user this Hotel?');">
+                            Delete
+                        </a>
+                    </td>
+                }
+            </tr>
+        }
+    </tbody>
+</table>
+
+<script>
+    function filterHotels() {
+        let input = document.getElementById("hotelSearch").value.toLowerCase();
+        let rows = document.querySelectorAll("#hotelsTable tbody tr");
+
+        rows.forEach(row => {
+            let hotelName = row.children[0].innerText.toLowerCase();
+            let description = row.children[1].innerText.toLowerCase();
+            let destination = row.children[2].innerText.toLowerCase();
+
+            if (hotelName.includes(input) ||
+                description.includes(input) ||
+                destination.includes(input)) {
+                row.style.display = "";
+            } else {
+                row.style.display = "none";
+            }
+        });
+    }
+</script>

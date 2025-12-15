@@ -1,0 +1,65 @@
+﻿@model Destination
+
+@{
+    ViewData["Title"] = "Destination Details";
+}
+
+<link rel="stylesheet" href="~/css/destinationDetails.css" asp-append-version="true" />
+
+<section class="details-header">
+    <h1>@Model.Name</h1>
+</section>
+
+<section class="details-container">
+
+    <div class="image-section">
+        <img src="@Url.Content(Model.Image)" alt="@Model.Name" />
+    </div>
+
+    <div class="info-section">
+        <h2>Description</h2>
+        <p>@Model.Description</p>
+
+        <h3>Landmarks</h3>
+
+        @if (Model.LandMarks != null && Model.LandMarks.Any())
+        {
+            <div class="landmark-grid">
+                @foreach (var landmark in Model.LandMarks)
+                {
+                    <div class="landmark-card" style="background-image:url('@Url.Content(landmark.ImageUrl)')">
+                        <div class="overlay"></div>
+                        <div class="landmark-info">
+                            <h4>@landmark.Name</h4>
+
+                            <a asp-action="LandMarkDetails"
+                               asp-controller="Destination"
+                               asp-route-id="@landmark.Id"
+                               class="btn landmark-btn">
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <p>No landmarks available for this destination.</p>
+        }
+
+        <div class="buttons">
+            @if (User.Identity.IsAuthenticated)
+            {
+                <a asp-controller="Trip" asp-action="GetAll" class="btn primary">View Trips</a>
+            }
+            else
+            {
+                <a asp-controller="Account" asp-action="Login" class="btn primary">Login to View Trips</a>
+            }
+
+            <a asp-action="Index" class="btn secondary">Back</a>
+        </div>
+    </div>
+</section>
+ 

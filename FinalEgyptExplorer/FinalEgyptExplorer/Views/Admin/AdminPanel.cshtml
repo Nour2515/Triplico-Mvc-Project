@@ -1,0 +1,12 @@
+﻿@using FinalEgyptExplorer.ViewModels
+@model AdminViewModel
+@{
+    ViewData["Title"] = "AdminPanel";
+}
+
+<h1>AdminPanel</h1>
+
+
+<a asp-action="GetAllUsers" asp-controller="Admin" asp-route-id="@Model.Users">Users</a>
+<a asp-action="GetAllTrips" asp-controller="Admin" asp-route-id="@Model.TripPackages">Trips</a>
+

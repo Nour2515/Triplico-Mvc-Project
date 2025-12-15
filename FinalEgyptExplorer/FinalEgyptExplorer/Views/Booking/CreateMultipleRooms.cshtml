@@ -1,0 +1,75 @@
+﻿@model FinalEgyptExplorer.ViewModels.MultiRoomBookingVm
+
+<link rel="stylesheet" href="~/css/MultiRoomBooking.css" />
+
+<div class="multiroom-container">
+    <h1 class="page-title">Book Multiple Rooms</h1>
+
+    <form asp-action="SaveMultiRooms" method="post" class="multiroom-form">
+
+        <div class="form-group">
+            <label asp-for="CheckInDate">Check In Date</label>
+            <input asp-for="CheckInDate" type="date" />
+        </div>
+
+        <h2 class="section-title">Rooms</h2>
+
+        <div class="rooms-grid">
+            @for (int i = 0; i < Model.Rooms.Count; i++)
+            {
+                <div class="room-card" data-price="@Model.Rooms[i].PricePerNight">
+                    <h3>@Model.Rooms[i].RoomType</h3>
+                    <p>
+                        Price per Night: @Model.Rooms[i].PricePerNight <br />
+                        Capacity: @Model.Rooms[i].Capacity
+                    </p>
+
+                    <input asp-for="Rooms[@i].RoomId" type="hidden" />
+                    <input asp-for="Rooms[@i].PricePerNight" type="hidden" />
+
+                    <div class="room-inputs">
+                        <div>
+                        <label>Room Type</label>
+                        <input asp-for="Rooms[@i].RoomType" readonly />
+                        </div>
+                        <div>
+                        <label>Number of Nights</label>
+                        <input asp-for="Rooms[@i].NumberOfNights" type="number" min="1" class="nights-input" />
+                        </div>
+                        <div>
+                        <label>Number of Persons</label>
+                        <input asp-for="Rooms[@i].NumberOfPersons" type="number" min="1" max="@Model.Rooms[i].Capacity" />
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <div class="totals">
+            <p><strong>Total Rooms:</strong> @Model.Rooms.Count</p>
+            <p><strong>Total Price:</strong> $<span id="totalPrice">0</span></p>
+        </div>
+
+        <button type="submit" class="book-btn">Book Selected Rooms</button>
+    </form>
+</div>
+
+@section Scripts {
+    <script>
+        function calculateTotal() {
+            let total = 0;
+            document.querySelectorAll('.room-card').forEach(function(card) {
+                const price = parseFloat(card.getAttribute('data-price')) || 0;
+                const nights = parseInt(card.querySelector('.nights-input').value) || 0;
+                total += price * nights;
+            });
+            document.getElementById('totalPrice').textContent = total.toFixed(2);
+        }
+
+        document.querySelectorAll('.nights-input').forEach(function(input) {
+            input.addEventListener('input', calculateTotal);
+        });
+
+        calculateTotal();
+    </script>
+}

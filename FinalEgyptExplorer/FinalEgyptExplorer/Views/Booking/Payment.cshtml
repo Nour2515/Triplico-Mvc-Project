@@ -1,0 +1,62 @@
+﻿@model FinalEgyptExplorer.ViewModels.PaymentVM
+
+<link rel="stylesheet" href="~/css/Payment.css" />
+
+<div class="payment-container">
+    <h1 class="page-title">Payment</h1>
+
+    <form asp-action="SavePayment" method="post" class="payment-form">
+
+        <div asp-validation-summary="All" class="validation-summary"></div>
+
+        <input asp-for="BookingId" type="hidden" />
+
+        @if (Model.HotelName == null)
+        {
+            <div class="form-group">
+                <label asp-for="TripName">Trip Name</label>
+                <input asp-for="TripName" readonly />
+            </div>
+        }
+        else
+        {
+            <div class="form-group">
+                <label>Hotel Name</label>
+                <input asp-for="HotelName" readonly />
+            </div>
+        }
+
+        <div class="form-group">
+            <label asp-for="Amount">Amount</label>
+            <input asp-for="Amount" readonly />
+        </div>
+
+        <div class="form-group">
+            <label asp-for="PaymentMethod">Payment Method</label>
+            <input asp-for="PaymentMethod" readonly />
+        </div>
+
+        <div class="form-group">
+            <label asp-for="CardHolderName">Card Holder Name</label>
+            <input asp-for="CardHolderName" />
+        </div>
+
+        <div class="form-group">
+            <label asp-for="CardNumber">Card Number</label>
+            <input asp-for="CardNumber" />
+        </div>
+
+        <div class="form-group">
+            <label asp-for="ExpiryDate">Expiry Date (MM/YY)</label>
+            <input asp-for="ExpiryDate" placeholder="MM/YY" pattern="^(0[1-9]|1[0-2])\/\d{2}$" />
+            <span asp-validation-for="ExpiryDate" class="validation-error"></span>
+        </div>
+
+        <div class="form-group">
+            <label asp-for="CVV">CVV</label>
+            <input asp-for="CVV" type="password" />
+        </div>
+
+        <button type="submit" class="pay-btn">Pay Now</button>
+    </form>
+</div>

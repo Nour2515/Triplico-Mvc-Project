@@ -1,0 +1,51 @@
+﻿@model List<TripPackage>
+
+@{
+    ViewData["Title"] = "Get All Trips";
+}
+
+<h1>All Trips</h1>
+
+
+<a asp-action="AddTrip"  class="btn btn-warning btn-sm">Add</a></>
+<table class="table table-striped table-bordered">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Trip Name</th>
+            <th>Price</th>
+            <th>Days</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Any())
+        {
+            foreach (var trip in Model)
+            {
+                <tr>
+                    <td>@trip.Id</td>
+                    <td>@trip.Title</td>
+                    <td>@trip.PriceperPerson</td>
+                    <td>@trip.number_of_Days</td>
+                    <td>
+                        <a asp-action="EditTrip" asp-controller="Admin" asp-route-id="@trip.Id"
+                           class="btn btn-warning btn-sm">Edit</a>
+
+                        <a asp-action="DeleteTrip" asp-controller="Admin" asp-route-id="@trip.Id"
+                           class="btn btn-danger btn-sm"
+                           onclick="return confirm('Are you sure you want to delete trip @trip.Title?');">
+                            Delete
+                        </a>
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="6" class="text-center">No trips found</td>
+            </tr>
+        }
+    </tbody>
+</table>

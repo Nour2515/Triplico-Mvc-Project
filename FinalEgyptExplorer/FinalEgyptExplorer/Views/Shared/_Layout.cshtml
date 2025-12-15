@@ -1,0 +1,101 @@
+﻿@{
+    Layout = null;
+}
+@using FinalEgyptExplorer.Models
+@using Microsoft.AspNetCore.Identity
+@inject SignInManager<User> SignInManager
+@inject UserManager<User> UserManager
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="Image/png" href="~/Images/Home/image.png" />
+
+    
+    <link rel="stylesheet" href="~/css/style.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/navbar.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/footer.css" asp-append-version="true" />
+
+    @RenderSection("Head", required: false)
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+            <a asp-controller="Home" asp-action="Index">
+                <img src="~/Images/Home/image.png" alt="Triplico Logo" />
+            </a>
+        </div>
+        <div class="nav-row">
+
+            <ul class="nav-links">
+                <li class="dropdown">
+                    <a>☰ Menu</a>
+                    <ul class="dropdown-menu">
+                        
+                        <li><a asp-controller="Destination" asp-action="GetAllDistination">Destinations</a></li>
+                        <li>
+                            <a asp-controller="Hotel" asp-action="Search">Hotels</a>
+                        </li>
+
+                        @if (User.Identity.IsAuthenticated && !User.IsInRole("Admin"))
+                        {
+                            <li><a asp-controller="TripPackages" asp-action="GetAllTrips">Trips</a></li>
+                            <li><a asp-controller="Booking" asp-action="GetAllBooking">MyBookings</a></li>
+                        }
+
+                        <li><a asp-controller="Home" asp-action="AboutUs">About Us</a></li>
+                    </ul>
+                </li>
+
+                @if (User.Identity.IsAuthenticated && User.IsInRole("Admin"))
+                {
+                    <li class="dropdown">
+                        <a>Admin</a>
+                        <ul class="dropdown-menu">
+                            <li><a asp-controller="Admin" asp-action="GetAllUsers">Users</a></li>
+                            <li><a asp-controller="Admin" asp-action="GetAllTrips">Trips</a></li>
+                        </ul>
+                    </li>
+                }
+            </ul>
+
+
+            <ul class="nav-sign">
+                @if (User.Identity.IsAuthenticated)
+                {
+                    <li>
+                        <form asp-controller="Account" asp-action="SignOut" method="post">
+                            <button type="submit">Logout</button>
+                        </form>
+                    </li>
+                }
+                else
+                {
+                    <li><a asp-controller="Account" asp-action="Login">Log In</a></li>
+                    <li><a asp-controller="Account" asp-action="Register">Sign Up</a></li>
+                }
+            </ul>
+        </div>
+
+        @RenderSection("NavbarExtras", required: false)
+    </nav>
+    
+    
+
+    <!-- Main Container -->
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <footer class="footer">
+        <p>© @DateTime.UtcNow.Year Triplico. All rights reserved.</p>
+    </footer>
+
+    <script src="~/js/script.js" asp-append-version="true"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

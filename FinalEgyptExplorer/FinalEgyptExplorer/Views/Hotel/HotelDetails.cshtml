@@ -1,0 +1,52 @@
+﻿@model FinalEgyptExplorer.Entities.Hotel
+
+<link rel="stylesheet" href="~/css/HotelDetails.css" />
+
+<div class="hotel-container">
+
+    <h1 class="hotel-title">@Model.Name</h1>
+    <p class="hotel-description">@Model.Description</p>
+
+    <form asp-action="BookRooms" asp-controller="Booking" method="post" class="booking-form">
+
+        <input type="hidden" name="hotelId" value="@Model.Id" />
+
+        <h2 class="section-title">Available Rooms</h2>
+
+        <div class="rooms-grid">
+
+            @if (Model.Rooms.Any(r => r.Availability))
+            {
+                @foreach (var r in Model.Rooms.Where(r => r.Availability))
+                {
+                    <label class="room-card">
+                        <input type="checkbox"
+                               name="selectedRoomIds"
+                               value="@r.Id"
+                               class="room-checkbox" />
+
+                        <div class="room-info">
+                            <h3>@r.Room_Type</h3>
+                            <p><strong>Price:</strong> @r.Price_per_Night EGP</p>
+                            <p><strong>Capacity:</strong> @r.Capacity</p>
+                        </div>
+                    </label>
+                }
+            }
+            else
+            {
+                <p class="no-rooms">No rooms available at the moment.</p>
+            }
+        </div>
+        @if (User.Identity.IsAuthenticated && !User.IsInRole("Admin"))
+        {
+            <button type="submit" class="book-btn">Book Selected Rooms</button>
+        }
+        else
+        
+        {
+            <button type="submit"><a asp-action="Login" asp-controller="Account">Book Selected Rooms</a></button>
+        }
+
+    </form>
+</div>

@@ -1,0 +1,56 @@
+﻿@model TripPackage
+
+@{
+    ViewData["Title"] = "Trip Details";
+}
+
+<link rel="stylesheet" href="~/css/trip-details.css" asp-append-version="true" />
+<div class="trip-details-container">
+
+    <h1 class="trip-title">@Model.Title</h1>
+
+    <p class="trip-description">
+        @Model.Description
+    </p>
+
+    <div class="trip-info-box">
+        <p><strong>Duration:</strong> @Model.number_of_Days Days</p>
+        <p><strong>Price per Person:</strong> @Model.PriceperPerson EGP</p>
+    </div>
+
+    <div class="trip-actions">
+        @if (User.Identity.IsAuthenticated)
+        {
+            if (!User.IsInRole("Admin"))
+            {
+                <a asp-action="Create"
+                   asp-controller="Booking"
+                   asp-route-tripId="@Model.Id"
+                   class="btn-primary-custom">
+                    Book Now!
+                </a>
+            }
+            else
+            {
+                <a asp-action="AdminPanel"
+                   asp-controller="Admin"
+                   class="btn-secondary-custom">
+                    Edit Trip
+                </a>
+            }
+        }
+        else
+        {
+            <a asp-action="Login"
+               asp-controller="Account"
+               class="btn-primary-custom">
+                Book Now!
+            </a>
+        }
+    </div>
+
+</div>
+
+@section Head {
+    <link rel="stylesheet" href="~/css/trip-details.css" asp-append-version="true" />
+}
